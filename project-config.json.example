@@ -1,0 +1,10 @@
+{
+  "_example": {
+    "watchFiles": [
+      {
+        "path": "package.json",
+        "message": "⚠️ package.json が更新されています。`npm install` を実行してください。"
+      }
+    ]
+  }
+}

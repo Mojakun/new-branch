@@ -1,0 +1,5 @@
+{
+  "/path/to/your/project1": "main",
+  "/path/to/your/project2": "develop",
+  "/path/to/your/project3": "master"
+}
