@@ -55,10 +55,14 @@
 ### Step 2: ブランチ作成
 
 1. `new-branch.sh` スクリプトを呼び出し:
+
+   **重要**: ユーザーの現在の作業ディレクトリ（作業中のGitリポジトリ）でスクリプトを実行する必要があります。
+
    ```bash
-   cd ~/.claude/skills/new-branch
-   bash new-branch.sh <branch-name> [--from <parent-branch>]
+   bash ~/.claude/skills/new-branch/new-branch.sh <branch-name> [--from <parent-branch>]
    ```
+
+   注意: `cd` で移動せず、現在のディレクトリのまま実行してください。
 
 2. スクリプトが以下を実行:
    - デフォルトブランチの検出（キャッシュ使用）
